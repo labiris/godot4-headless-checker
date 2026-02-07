@@ -1,0 +1,11 @@
+# Godot logs
+logs/
+build_log_*.txt
+
+# Godot editor metadata
+.godot/
+*.import
+
+# OS generated files
+.DS_Store
+Thumbs.db
